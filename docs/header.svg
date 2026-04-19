@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e94560"/>
+      <stop offset="25%" stop-color="#f5a623"/>
+      <stop offset="50%" stop-color="#7ed56f"/>
+      <stop offset="75%" stop-color="#45b7d1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="swatchShadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="220" rx="12" fill="url(#bg)"/>
+
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03" stroke="#fff" stroke-width="0.5">
+    <line x1="0" y1="44" x2="800" y2="44"/>
+    <line x1="0" y1="88" x2="800" y2="88"/>
+    <line x1="0" y1="132" x2="800" y2="132"/>
+    <line x1="0" y1="176" x2="800" y2="176"/>
+    <line x1="160" y1="0" x2="160" y2="220"/>
+    <line x1="320" y1="0" x2="320" y2="220"/>
+    <line x1="480" y1="0" x2="480" y2="220"/>
+    <line x1="640" y1="0" x2="640" y2="220"/>
+  </g>
+
+  <!-- Color swatch row -->
+  <g filter="url(#swatchShadow)" transform="translate(120, 55)">
+    <rect x="0" y="0" width="80" height="40" rx="6" fill="#e94560"/>
+    <rect x="90" y="0" width="80" height="40" rx="6" fill="#f5a623"/>
+    <rect x="180" y="0" width="80" height="40" rx="6" fill="#7ed56f"/>
+    <rect x="270" y="0" width="80" height="40" rx="6" fill="#45b7d1"/>
+    <rect x="360" y="0" width="80" height="40" rx="6" fill="#a855f7"/>
+  </g>
+
+  <!-- Eyedropper icon -->
+  <g transform="translate(600, 42) scale(0.8)" fill="none" stroke="#fff" stroke-width="2" opacity="0.15">
+    <path d="M20 60 L60 20 C65 15 75 15 80 20 C85 25 85 35 80 40 L40 80 L10 90 Z"/>
+    <circle cx="80" cy="20" r="8"/>
+  </g>
+
+  <!-- Title -->
+  <text x="400" y="142" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="url(#titleGrad)" filter="url(#glow)">
+    chromex
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="180" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#8892b0" letter-spacing="3">
+    DOMINANT COLOR PALETTE EXTRACTOR
+  </text>
+
+  <!-- Bottom accent line -->
+  <rect x="280" y="198" width="240" height="3" rx="1.5" fill="url(#titleGrad)" opacity="0.6"/>
+</svg>
